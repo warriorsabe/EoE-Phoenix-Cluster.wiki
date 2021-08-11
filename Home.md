@@ -1,0 +1,1 @@
+[Redirect to Edge of Eternity wiki](https://github.com/warriorsabe/Edge-Of-Eternity/wiki/Star-systems)
